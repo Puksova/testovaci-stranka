@@ -1,0 +1,27 @@
+h1 {
+  color: blueviolet;
+}
+h3 {
+  color: blue;
+}
+img {
+  border-radius: 30px;
+}
+th {
+  border: 1px;
+  padding: 0.5rem;
+  text-align: left;
+  background-color: aqua;
+  border-right: 1px solid blueviolet;
+}
+td {
+  border-right: 1px solid blueviolet;
+  border-top: 1px solid blueviolet;
+  padding: 1rem;
+  text-align: left;
+}
+table {
+  border: 1px solid violet;
+  border-spacing: 0;
+  margin-bottom: 2rem;
+}
